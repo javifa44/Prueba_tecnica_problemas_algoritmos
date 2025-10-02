@@ -1,0 +1,141 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+h1{
+    color:darkblue;
+}
+
+button{
+    background-color: green;
+    color:white;
+    border:none;
+    padding: 12px 20px;
+    border-radius:8px;
+    cursor: pointer;
+    font-size:16px
+}
+
+button:hover{
+    background-color: darkgreen;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input[type="text"] {
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  width: 260px;
+}
+/* === Utilidades generales === */
+* { box-sizing: border-box; }
+:root {
+  --bg: #f0f0f0;
+  --text: #222;
+  --muted: #666;
+  --primary: #0a7;
+  --primary-dark: #086;
+  --card: #fff;
+  --border: #ddd;
+}
+
+body { color: var(--text); background: var(--bg); }
+
+/* Contenedor centrado (mejor que centrar TODO el body) */
+.container {
+  max-width: 720px;
+  margin: 40px auto;
+  text-align: left;       /* así solo centras lo que quieras con utilidades */
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 8px rgba(0,0,0,.04);
+}
+
+/* Grid para el home (tarjetas/enlaces a apps) */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+.card h2 { margin: 0 0 8px; font-size: 18px; }
+.card p { margin: 0 0 12px; color: var(--muted); }
+
+/* Botones secundarios para links tipo “Abrir” o “Volver” */
+a.btn, .btn {
+  display: inline-block;
+  background: var(--primary);
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+a.btn:hover, .btn:hover { background: var(--primary-dark); }
+
+/* Vuelve al home */
+a.volver { display: inline-block; margin-top: 18px; }
+
+/* Formularios más cómodos */
+form .row { margin-bottom: 12px; }
+input[type="number"],
+input[type="text"],
+select {
+  width: 100%;
+  max-width: 320px;
+}
+input:focus, select:focus {
+  outline: 2px solid #87cefa; /* foco visible */
+  border-color: #87cefa;
+}
+.help { color: var(--muted); font-size: 13px; }
+
+/* Mensajes */
+.error { color: #b00020; }
+.ok    { color: #0a7; }
+
+/* Tabla (para amortización) */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  background: #fff;
+}
+.table th, .table td {
+  border: 1px solid var(--border);
+  padding: 8px 10px;
+  text-align: right;        /* números a la derecha */
+  font-variant-numeric: tabular-nums; /* columnas alineadas */
+}
+.table th {
+  background: #fafafa;
+  text-align: center;       /* encabezados centrados */
+  position: sticky;
+  top: 0;
+}
+.table tfoot td {
+  font-weight: bold;
+  background: #fafafa;
+}
+
+/* Responsividad rápida */
+@media (max-width: 480px) {
+  .container { margin: 20px 12px; padding: 16px; }
+  h1 { font-size: 22px; }
+}
+
